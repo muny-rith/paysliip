@@ -156,9 +156,9 @@ body {
 }
 
 .card-id {
-  font-size: 0.875rem;
-  font-weight: 500;
-  color: var(--text-muted);
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: black;
 }
 
 .card-name {
@@ -193,7 +193,8 @@ body {
 }
 
 .amount-usd {
-  color: #16a34a; /* Green for USD */
+  color: #16a34a;
+  /* Green for USD */
 }
 
 /* Print Specific Styles */
@@ -208,7 +209,9 @@ body {
     print-color-adjust: exact !important;
   }
 
-  html, body, #root {
+  html,
+  body,
+  #root {
     width: 100% !important;
     margin: 0 !important;
     padding: 0 !important;
@@ -230,22 +233,27 @@ body {
     display: flex !important;
     flex-wrap: wrap !important;
     align-content: flex-start !important;
-    width: 190mm !important; /* 210mm total - 20mm margins */
-    height: 277mm !important; /* 297mm total - 20mm margins */
+    width: 190mm !important;
+    /* 210mm total - 20mm margins */
+    height: 277mm !important;
+    /* 297mm total - 20mm margins */
     margin: 0 !important;
     padding: 0 !important;
-    gap: 0 !important; 
+    gap: 0 !important;
     border-top: 1px dashed #888 !important;
     border-left: 1px dashed #888 !important;
     box-sizing: border-box !important;
   }
 
   .payslip-cut-box {
-    width: calc(100% / 3) !important; /* Use fraction to perfectly avoid pixel rounding wrap bugs */
-    height: calc(100% / 5) !important; /* Use fraction to avoid vertical page breaking bugs */
+    width: calc(100% / 3) !important;
+    /* Use fraction to perfectly avoid pixel rounding wrap bugs */
+    height: calc(100% / 5) !important;
+    /* Use fraction to avoid vertical page breaking bugs */
     border-right: 1px dashed #888 !important;
     border-bottom: 1px dashed #888 !important;
-    padding: 4mm !important; /* The 4mm white gap around the card */
+    padding: 4mm !important;
+    /* The 4mm white gap around the card */
     box-sizing: border-box !important;
     page-break-inside: avoid !important;
   }
@@ -259,7 +267,8 @@ body {
     width: 100% !important;
     height: 100% !important;
     margin: 0 !important;
-    padding: 4mm !important; /* Internal padding */
+    padding: 4mm !important;
+    /* Internal padding */
     box-sizing: border-box !important;
     display: flex !important;
     flex-direction: column !important;
@@ -271,9 +280,9 @@ body {
     margin-bottom: 0.5rem !important;
     padding-bottom: 0.25rem !important;
   }
-  
+
   .card-id {
-    font-size: 0.75rem !important;
+    font-size: 1.2rem !important;
   }
 
   .card-name {
@@ -288,4 +297,3 @@ body {
     font-size: 0.95rem !important;
   }
 }
-
